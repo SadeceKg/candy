@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mythical_app_name">Mythical Match</string>
+    <string name="mythical_world_name">Aetheria\'nın Cennet Bahçeleri</string>
+    <string name="mythical_player_name">Varis</string>
+    <string name="mythical_guide_name">Luna</string>
+    
+    <!-- Game elements -->
+    <string name="element_fire">Ateş</string>
+    <string name="element_water">Su</string>
+    <string name="element_earth">Toprak</string>
+    <string name="element_air">Hava</string>
+    <string name="element_light">Işık</string>
+    <string name="element_dark">Karanlık</string>
+    <string name="element_dragon">Ejderha Gözü</string>
+    
+    <!-- Special powers -->
+    <string name="power_titan_fist">Titan Yumruğu</string>
+    <string name="power_dragon_breath">Ejderha Soluğu</string>
+    
+    <!-- UI elements -->
+    <string name="play_button">Oyna</string>
+    <string name="story_button">Hikaye</string>
+    <string name="help_button">Nasıl Oynanır</string>
+    <string name="pause_button">Duraklat</string>
+    <string name="resume_button">Devam</string>
+    <string name="score_text">Kristal Enerjisi: %1$d</string>
+    
+    <!-- Story elements -->
+    <string name="story_title">Aetheria Dünyası</string>
+    <string name="story_text">Aetheria dünyasında, karanlık büyücü Malachar bin yıldır hüküm sürüyor. Ejderha Tanrıça Celestia'nın lanetiyle karanlığa gömülen bu dünyayı kurtarmak için, sen varsıl prenses Luna'nın rehberliğinde kristal toplamalısın. Her topladığın kristal, Malachar'ın gücüne karşı bir ışıktır.</string>
+    
+    <!-- Help elements -->
+    <string name="help_title">Nasıl Oynanır</string>
+    <string name="help_text">1. Kristalleri 3'lü, 4'lü veya 5'li sıralar halinde eşleştir.\n\n2. 4'lü eşleştirmeler Titan Yumruğu oluşturur.\n\n3. 5'li eşleştirmeler Ejderha Gözü kristalini ortaya çıkarır.\n\n4. Özel kristaller daha güçlü etkilere sahiptir.\n\n5. Hedefin, Malachar'ın lanetini kırmak için yeterli kristal enerjisi toplamak!</string>
+</string>
+</resources>
